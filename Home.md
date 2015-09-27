@@ -1,6 +1,6 @@
 Welcome to the ROSCoq wiki!
 It assumes that you have have read the accompanying [paper](http://www.cs.cornell.edu/~aa755/ROSCoq/ROSCOQ.pdf).
-Questions are very welcome. Please create an issue.
+Questions are very welcome. Please create an [issue](https://github.com/aa755/ROSCoq/issues/new).
 
 * Installation
     + Dependencies
@@ -17,4 +17,4 @@ Questions are very welcome. Please create an issue.
         - Providing ROS-specific implementation details
         - Extracting software agents to Haskell and running them.
 * Extending ROSCoq
-    * Exporting Haskell functions to Coq
+    * Exporting effectful Haskell functions to Coq
