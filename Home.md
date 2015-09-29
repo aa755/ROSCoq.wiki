@@ -3,7 +3,7 @@ It assumes that you have have read the accompanying [paper](http://www.cs.cornel
 Questions are very welcome. Please create an [issue](https://github.com/aa755/ROSCoq/issues/new).
 
 * [[Installation]]
-    + Dependencies
+    + [Dependencies](../Installation#Dependencies)
     + Installing
     + Testing 
 * Tutorial
