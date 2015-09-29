@@ -5,6 +5,7 @@ ROSCoq has several specific dependencies. We provide installation instructions f
 * Coq is obviously needed. Recently, several bug-fixes and extensions have been made to Coq's extraction mechanism for Haskell. Please use the tip of the Coq 8.5 branch:  
 
     `git clone https://github.com/coq/coq.git`  
+    `cd coq`  
     `git checkout v8.5`  
 
     [Optional] To be super safe, please use the exact commit used to test the instructions on this wiki.  
@@ -13,8 +14,7 @@ ROSCoq has several specific dependencies. We provide installation instructions f
      The following command can be used to install the dependencies of Coq:  
     `sudo apt-get install ocaml camlp5 liblablgtk2-ocaml-dev liblablgtksourceview2-ocaml-dev`  
      
-     Then, compile Coq as follows:
-     `cd coq`  
+     Then, compile Coq as follows:  
      `./configure`  
      `make -j4` #in the rest of the wiki, replace `-j4` by `-jN` where N is the number of free cores in your computer  
       `sudo make install`  #Consult Coq documentation to do a local install if you don't have root privileges
