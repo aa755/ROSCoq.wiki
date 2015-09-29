@@ -37,4 +37,7 @@ Now, compile ROSCoq itself:
 
 Now you are ready to develop robotic progams and their proofs of correctness in Coq.
 Our tutorial can help you get started.
-You can skip the additional steps below if you don't intend run those programs on actual robots.
+You can skip the steps below if you don't intend run those programs on actual robots.  
+`cd roshask`  
+`cabal update`  
+`cabal install -j2 --force-reinstalls`
