@@ -11,7 +11,7 @@ ROSCoq has several specific dependencies. We provide installation instructions f
     `git checkout b6d5a9f47634371aa18c6e3159c6bc24203d229f -b roscoq`  
 
      The following command can be used to install the dependencies of Coq:  
-    `sudo apt-get install git ocaml camlp5 liblablgtk2-ocaml-dev liblablgtksourceview2-ocaml-dev`  
+    `sudo apt-get install ocaml camlp5 liblablgtk2-ocaml-dev liblablgtksourceview2-ocaml-dev`  
      
      Then, compile Coq as follows:
      `cd coq`  
