@@ -26,6 +26,7 @@ The dependencies below are only needed if you wish to run ROSCoq programs on rob
 * [ROS](http://www.ros.org) (Robot Operating System) is needed to be able to control actual robots. Please follow the instructions [here](http://www.cs.cornell.edu/~aa755/ROSCoq/installROS.html). If you do not have an [iRobot Create](http://www.irobot.com/About-iRobot/STEM/Create-2.aspx), skip the section on testing the robot. Note that these instructions install the [Indigo](http://wiki.ros.org/indigo) version of ROS, which is the latest LTS version. The latest version, Jade, does not yet have drivers for iRobot Create.
 * ROSCoq include my fork of [roshask](https://github.com/acowley/roshask) as a submodule. roshask provides Haskell bindings for ROS. After extraction to Haskell, ROSCoq programs call roshask functions to interact with ROS. You can install the dependencies of roshask as follows:  
     `sudo apt-get install haskell-platform libcrypto++-dev libssl-dev`  
+This fork of roshask also builds Coq types for [ROS message types](http://wiki.ros.org/msg), and directives to extract them to their Haskell counterparts.  
 
 # Installing ROSCoq
     git clone --recursive https://github.com/aa755/ROSCoq.git
@@ -40,4 +41,12 @@ Our tutorial can help you get started.
 You can skip the steps below if you don't intend run those programs on actual robots.  
 `cd roshask`  
 `cabal update`  
-`cabal install -j2 --force-reinstalls`
+`cabal install -j2 --force-reinstalls`  
+
+You also need to set 3 environment variables. So that roshask can correctly compile the Coq files it produces.  Please replace `~` by the place where you cloned ROSCoq.  
+`export COQ_ROSCOQ_PHYSICAL=~/ROSCoq/src/`  
+`export COQ_CoRN_PHYSICAL=~/ROSCoq/dependencies/corn/`  
+`export COQ_MathClasses_PHYSICAL=~/ROSCoq/dependencies/corn/math-classes/src/`  
+You should add the above three lines to `~/.bashrc` and then execute `source ~/.bashrc`
+
+
