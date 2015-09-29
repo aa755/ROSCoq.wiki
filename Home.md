@@ -4,14 +4,13 @@ Questions are very welcome. Please create an [issue](https://github.com/aa755/RO
 
 * [[Installation]]
     + [Dependencies](../wiki/Installation#Dependencies)
-    + Installing
-    + Testing 
+    + [Installing ROSCoq](../wiki/Installation#installing-roscoq)
 * Tutorial
-    + Specifying the physical model
-    + Specifying Agents (Nodes)
-        - Specifying the collection of agents
-        - Specifying hardware agents
-        - Specifying software agents
+    + Specification
+        * Physical model
+        * Agents (Nodes)
+           - Hardware agents
+           - Software agents
     + Proving Properties
     + Running the Software Agents
         - Providing ROS-specific implementation details
