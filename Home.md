@@ -5,15 +5,15 @@ Questions are very welcome. Please create an [issue](https://github.com/aa755/RO
 * [[Installation]]
     + [Dependencies](../wiki/Installation#Dependencies)
     + [Installing ROSCoq](../wiki/Installation#installing-roscoq)
-* Tutorial
-    + Specification
-        * Physical model
-        * Agents (Nodes)
-           - Hardware agents
-           - Software agents
-    + Proving Properties
+* Tutorial (explanations in natural language will be added)
+    + [Specification](http://www.cs.cornell.edu/~aa755/ROSCoq/coqdocnew/iCreateMoveToLoc.html#rllllfjkfhsdakfsdakh)
+        * [Physical model](http://www.cs.cornell.edu/~aa755/ROSCoq/coqdocnew/ROSCOQ.robots.icreate.html#iCreate)
+        * [Agents (Nodes)](http://www.cs.cornell.edu/~aa755/ROSCoq/coqdocnew/iCreateMoveToLoc.html#locNode)
+           - [Hardware agents](http://www.cs.cornell.edu/~aa755/ROSCoq/coqdocnew/ROSCOQ.robots.icreate.html#HwAgent)
+           - [Software agents](http://www.cs.cornell.edu/~aa755/ROSCoq/coqdocnew/iCreateMoveToLoc.html#SwProcess)
+    + [Proving Properties](http://www.cs.cornell.edu/~aa755/ROSCoq/coqdocnew/iCreateMoveToLoc.html#Ev3Y')
     + Running the Software Agents
-        - Providing ROS-specific implementation details
-        - Extracting software agents to Haskell and running them.
+        - [Providing ROS-specific implementation details](http://www.cs.cornell.edu/~aa755/ROSCoq/coqdocnew/icreateMoveToLocExt.html#TopicRosHaskImplementable)
+        - [Extracting software agents to Haskell and running them](https://github.com/aa755/ROSCoq/blob/master/examples/Makefile#L8).
 * Extending ROSCoq
     * Exporting effectful Haskell functions to Coq
