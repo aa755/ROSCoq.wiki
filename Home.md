@@ -12,7 +12,7 @@ Questions are very welcome. Please create an [issue](https://github.com/aa755/RO
            - [Hardware agents](http://www.cs.cornell.edu/~aa755/ROSCoq/coqdocnew/ROSCOQ.robots.icreate.html#HwAgent)
            - [Software agents](http://www.cs.cornell.edu/~aa755/ROSCoq/coqdocnew/iCreateMoveToLoc.html#SwProcess)
     + [Proving Properties](http://www.cs.cornell.edu/~aa755/ROSCoq/coqdocnew/iCreateMoveToLoc.html#Ev3Y')
-    + [Running the Software Agents](https://github.com/aa755/ROSCoq/blob/master/examples/Makefile#L8)
+    + [Running the Software Agents](https://github.com/aa755/ROSCoq/blob/master/examples/Makefile)
         - [Providing ROS-specific implementation details](http://www.cs.cornell.edu/~aa755/ROSCoq/coqdocnew/icreateMoveToLocExt.html#TopicRosHaskImplementable)
         - [Extracting software agents to Haskell and running them](https://github.com/aa755/ROSCoq/blob/a80f8323dd71c93ba750acb83bffeb3111af0bee/examples/icreateMoveToLocExt.v#L99).
 * Extending ROSCoq
