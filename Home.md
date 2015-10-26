@@ -5,12 +5,12 @@ Questions are very welcome. Please create an [issue](https://github.com/aa755/RO
 * [[Installation]]
     + [Dependencies](../wiki/Installation#Dependencies)
     + [Installing ROSCoq](../wiki/Installation#installing-roscoq)
-* Tutorial (explanations in natural language will be added)
+* Tutorial (more explanations in natural language will be added)
     + [Specification of a robot](http://www.cs.cornell.edu/~aa755/ROSCoq/coqdocnew/ROSCOQ.robots.icreate.html)
-    + [Specification of a cyber-physical system](http://www.cs.cornell.edu/~aa755/ROSCoq/coqdocnew/icreateMoveToLoc.html)
-    + [Proving properties](http://www.cs.cornell.edu/~aa755/ROSCoq/coqdocnew/icreateMoveToLoc.html#lab11)
-    + [Running the software agents](https://github.com/aa755/ROSCoq/blob/master/examples/Makefile)
-        - [Providing ROS-specific implementation details](http://www.cs.cornell.edu/~aa755/ROSCoq/coqdocnew/icreateMoveToLocExt.html#TopicRosHaskImplementable)
-        - [Extracting software agents to Haskell and running them](https://github.com/aa755/ROSCoq/blob/a80f8323dd71c93ba750acb83bffeb3111af0bee/examples/icreateMoveToLocExt.v#L99).
+    + [Specification of a cyber-physical system](http://www.cs.cornell.edu/~aa755/ROSCoq/coqdocnew/ICreateMoveToLoc.spec.html)
+    + [Proving properties](http://www.cs.cornell.edu/~aa755/ROSCoq/coqdocnew/ICreateMoveToLoc.correctness.html)
+    + [Running the software agents](https://github.com/aa755/ROSCoq/blob/master/examples/icreateMoveToLoc/Makefile)
+        - [Providing ROS-specific implementation details](http://www.cs.cornell.edu/~aa755/ROSCoq/coqdocnew/ICreateMoveToLoc.haskellExtraction.html#TopicRosHaskImplementable)
+        - [Extracting software agents to Haskell and running them](https://github.com/aa755/ROSCoq/blob/master/examples/icreateMoveToLoc/haskellExtraction.v#L100).
 * Extending ROSCoq
     * Exporting effectful Haskell functions to Coq
