@@ -16,8 +16,8 @@ When using constructive reals, one function ([Qplus_strext0](http://www.cs.corne
 
 
 ### Adding a main function
-We showed how to create programs of type `Node unit` from ROSCoq software agents. When extracted,
-these programs will have type `Node ()` in Haskell. The `Node` monad is defined in `roshask`, the Haskell bindings for the Robot Operating System. `roshask` provides the function `Ros.Node.runNode` of type `Node () -> IO ()`. It can be used to write a `main` function of type `IO ()`.
+We [showed](http://www.cs.cornell.edu/~aa755/ROSCoq/coqdocnew/ICreateMoveToLoc.haskellExtraction.html#lab3) how to create programs of type `Node unit` from ROSCoq software agents. When extracted,
+these programs will have type `Node ()` in Haskell. The `Node` monad is [defined](https://hackage.haskell.org/package/roshask-0.2.1/docs/Ros-Node.html) in `roshask`, the Haskell bindings for the Robot Operating System. `roshask` provides the function `Ros.Node.runNode` of type `Node () -> IO ()`. It can be used to write a `main` function of type `IO ()`.
 [This line](https://github.com/aa755/ROSCoq/blob/master/examples/icreateMoveToLoc/Makefile#L6) adds a main function to the extract of our example.
 
 ### Compiling
