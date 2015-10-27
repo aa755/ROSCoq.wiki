@@ -11,7 +11,16 @@ The [script](https://github.com/aa755/ROSCoq/blob/master/src/shim/Haskell/postPr
 
 
 ### Other fixes
+When using constructive reals, one function ([Qplus_strext0](http://www.cs.cornell.edu/~aa755/ROSCoq/coqdocnew/CoRN.model.structures.Qsec.html#Qplus_strext0)) is known to extract incorrectly to Haskell. Find its definition and in the type declaration, change 
+`Prelude.Either () ()` to `Prelude.Either Any Any`
 
 
+### Adding a main function
+We showed how to create programs of type `Node unit` from ROSCoq software agents. When extracted,
+these programs will have type `Node ()` in Haskell. The `Node` monad is defined in `roshask`, the Haskell bindings for the Robot Operating System. `roshask` provides the function `Ros.Node.runNode` of type `Node () -> IO ()`. It can be used to write a `main` function of type `IO ()`.
+[This line](https://github.com/aa755/ROSCoq/blob/master/examples/icreateMoveToLoc/Makefile#L6) adds a main function to the extract of our example.
+
+### Compiling
+The result of the above fixes is [known](https://github.com/aa755/ROSCoq/blob/master/examples/icreateMoveToLoc/Makefile#L10) to compile with GHC.
 
 ## Running it
