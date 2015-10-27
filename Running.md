@@ -24,3 +24,10 @@ these programs will have type `Node ()` in Haskell. The `Node` monad is [defined
 The result of the above fixes is [known](https://github.com/aa755/ROSCoq/blob/master/examples/icreateMoveToLoc/Makefile#L10) to compile with GHC.
 
 ## Running it
+Some familiarity with the basic [graph concepts](http://wiki.ros.org/ROS/Tutorials/UnderstandingNodes) of the Robot Operating System (ROS) is needed to understand these steps     
+1. Start roscore:  `abhishek@abhishek-desktop:~$ roscore `    
+2. Start the drivers of the robot. For our example which uses the iRobot create drivers, the following works:        
+`abhishek@abhishek-desktop:~$ roslaunch turtlebot_bringup minimal.launch`    
+3. The above drivers provide an API that is different from our axiomatization of the robot, which was based on the [old drivers](http://pharos.ece.utexas.edu/wiki/index.php/Writing_A_Simple_Node_that_Moves_the_iRobot_Create_Robot#Talking_on_Topic_cmd_vel). The difference is that the old driver kept following the last received velocity command indefinitely, whereas the new one does that for only 1/10 seconds. So we wrote a [wrapper](https://github.com/aa755/roshask/blob/master/Examples/Turtle/src/IcreateDriver.hs) which provides the old interface by repeating the last message at 10Hz. Our wrapper can be started as follows:    
+4. Running the ROSCoq program:  `./icreateMoveToLoc`         
+5. Testing it using the external agent.    ``
