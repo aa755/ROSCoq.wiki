@@ -8,4 +8,10 @@ To enable this cross language interoperation ROS defines a language independent 
 ROS messages types are specified as language-independent [.msg files](http://wiki.ros.org/msg). 
 Client libraries for a language are responsible converting a .msg file to language specific code, to create, (de-)serialize such messages in accordance with ROS guidelines, so that the agents (possibly written in a different) receiving them can correctly interpret such messages.
 
-The [roshask] Haskell client library for ROS already provides a mechanism to generate Haskell types and utilities for ROS .msg files. Our fork of [roshask] also generates Coq wrappers for such Haskell types. 
+The [roshask] Haskell client library for ROS already provides a mechanism to generate Haskell types and utilities for ROS .msg files. Our fork of [roshask] also generates Coq wrappers for such Haskell types.
+Here is an example:
+ROS .msg file : http://docs.ros.org/api/geometry_msgs/html/msg/Vector3.html
+Haskell type : https://github.com/aa755/ROSCoq/blob/master/doc/Vector3.hs
+Coq type: http://www.cs.cornell.edu/~aa755/ROSCoq/coqdocnew/Ros.geometry_msgs.Vector3.html
+
+ 
