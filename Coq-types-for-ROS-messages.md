@@ -1,0 +1,1 @@
+# Generate Coq types for ROS messages
