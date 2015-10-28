@@ -36,4 +36,4 @@ This line specifies the options needed to be passed to the Coq compiler so that 
 
 ##TODO
 The generated Coq files may fail to compile, because the generated Coq source file may depend on Coq types that [haven't yet been defined](https://github.com/aa755/roshask/issues/2).  However, It should be easy to define them.
-If the Coq file for your ROS type doesn't compile, please create an issue stating that type, and I will be happy to do enough to make at least that type compile.
+If the Coq file for your ROS type doesn't compile, please create an issue stating that ROS .msg file, and I will be happy to define enough Coq types to make the Coq file for your .msg file compile.
