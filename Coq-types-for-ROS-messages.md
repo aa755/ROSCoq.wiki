@@ -22,6 +22,7 @@ any arguments. Our modifications merely generate Coq types as well whenever Hask
 and compile the resultant Coq files.
 
 ## Steps
+Please ensure that you have [installed our fork of `roshask`](../wiki/Installation#installing-our-roshask-fork).
 Perhaps the easiest way to use `roshask` to generate message types is to write a `package.xml` which lists (as dependencies) the ROS packages exporting the required message types as .msg files. Here is the [`package.xml`](https://github.com/aa755/ROSCoq/blob/master/examples/icreateMoveToLoc/manifest.xml) file for our example,
 which needs the above mentioned `Vector3` message from the `geometry_msgs` ROS package.
 Then running `roshask dep` in the directory containing `package.xml` will generate and compile the Haskell and Coq files. 
