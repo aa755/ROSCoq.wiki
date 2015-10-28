@@ -35,5 +35,5 @@ which begin with "Coq LoadPath" and contain the name of the relevant ROS package
 This line specifies the options needed to be passed to the Coq compiler so that it can find the generated Coq files.
 
 ##TODO
-The generated Coq files may fail to compile, because the generated Coq source file may depend on Coq types that haven't yet been defined.  However, It should be easy to define them.
-Please file an issue and I will be happy to do it,
+The generated Coq files may fail to compile, because the generated Coq source file may depend on Coq types that [haven't yet been defined](https://github.com/aa755/roshask/issues/2).  However, It should be easy to define them.
+If the Coq file for your ROS type doesn't compile, please create an issue stating that type, and I will be happy to do enough to make at least that type compile.
