@@ -36,6 +36,7 @@ Please open installDependencies.sh and replace `-j2` accordingly. This is option
 Now, compile ROSCoq itself:  
 `scons -j2 -k`
 
+## Installing our `roshask` fork
 Now you are ready to develop robotic progams and their proofs of correctness in Coq.
 Our tutorial can help you get started.
 You can skip the steps below if you don't intend run those programs on actual robots.  
