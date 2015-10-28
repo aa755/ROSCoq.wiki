@@ -26,7 +26,7 @@ The dependencies below are only needed if you wish to run ROSCoq programs on rob
 * [ROS](http://www.ros.org) (Robot Operating System) is needed to be able to control actual robots. Please follow the instructions [here](http://www.cs.cornell.edu/~aa755/ROSCoq/installROS.html). If you do not have an [iRobot Create](http://www.irobot.com/About-iRobot/STEM/Create-2.aspx), skip the section on testing the robot. Note that these instructions install the [Indigo](http://wiki.ros.org/indigo) version of ROS, which is the latest LTS version. The latest version, Jade, does not yet have drivers for iRobot Create.
 * ROSCoq include my fork of [roshask](https://github.com/acowley/roshask) as a submodule. roshask provides Haskell bindings for ROS. After extraction to Haskell, ROSCoq programs call roshask functions to interact with ROS. You can install the dependencies of roshask as follows:  
     `sudo apt-get install haskell-platform libcrypto++-dev libssl-dev`  
-This fork of roshask also builds Coq types for [ROS message types](http://wiki.ros.org/msg), and directives to extract them to their Haskell counterparts.  
+This fork of roshask also [builds Coq types](https://github.com/aa755/ROSCoq/wiki/Coq-types-for-ROS-messages) for [ROS message types](http://wiki.ros.org/msg), and directives to extract them to their Haskell counterparts.  
 
 # Installing ROSCoq
     git clone --recursive https://github.com/aa755/ROSCoq.git
