@@ -10,7 +10,7 @@ Questions are very welcome. Please create an [issue](https://github.com/aa755/RO
     + [Specification of a cyber-physical system](http://www.cs.cornell.edu/~aa755/ROSCoq/coqdocnew/ICreateMoveToLoc.spec.html)
     + [Proving properties](http://www.cs.cornell.edu/~aa755/ROSCoq/coqdocnew/ICreateMoveToLoc.correctness.html)
     + Running the software agents
-        - [Generating Coq types for message types of the Robot Operating System (ROS)](https://github.com/aa755/ROSCoq/blob/master/examples/icreateMoveToLoc/manifest.xml)
+        - [Generating Coq types for message types of the Robot Operating System](../wiki/Coq-types-for-ROS-messages)
         - [Providing implementation details, and extracting to Haskell](http://www.cs.cornell.edu/~aa755/ROSCoq/coqdocnew/ICreateMoveToLoc.haskellExtraction.html)
         - [Compiling and running the Haskell program](../wiki/Running)
 * Extending ROSCoq
