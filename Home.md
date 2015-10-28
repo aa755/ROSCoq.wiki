@@ -5,7 +5,7 @@ Questions are very welcome. Please create an [issue](https://github.com/aa755/RO
 * [[Installation]]
     + [Dependencies](../wiki/Installation#Dependencies)
     + [Installing ROSCoq](../wiki/Installation#installing-roscoq)
-* Tutorial (more explanations in natural language will be added)
+* Tutorial
     + [Specification of a robot](http://www.cs.cornell.edu/~aa755/ROSCoq/coqdocnew/ROSCOQ.robots.icreate.html)
     + [Specification of a cyber-physical system](http://www.cs.cornell.edu/~aa755/ROSCoq/coqdocnew/ICreateMoveToLoc.spec.html)
     + [Proving properties](http://www.cs.cornell.edu/~aa755/ROSCoq/coqdocnew/ICreateMoveToLoc.correctness.html)
