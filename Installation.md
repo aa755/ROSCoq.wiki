@@ -3,22 +3,7 @@ ROSCoq has several specific dependencies. We provide installation instructions f
 * OS: We recommend Ubuntu 14.04 LTS, especially if you wish to run ROSCoq programs on robots. 
 * Git is needed to download sources. Scons is needed to build ROSCoq. On Ubuntu, these can be installed using:  
     `sudo apt-get install git scons`  
-* Coq is obviously needed. Recently, several bug-fixes and extensions have been made to Coq's extraction mechanism for Haskell. Please use the tip of the Coq 8.5 branch:  
-
-    `git clone https://github.com/coq/coq.git`  
-    `cd coq`  
-    `git checkout v8.5`  
-
-    [Optional] To be super safe, please use the exact commit used to test the instructions on this wiki.  
-    `git checkout b6d5a9f47634371aa18c6e3159c6bc24203d229f -b roscoq`  
-
-     The following command can be used to install the dependencies of Coq:  
-    `sudo apt-get install ocaml camlp5 liblablgtk2-ocaml-dev liblablgtksourceview2-ocaml-dev`  
-     
-     Then, compile Coq as follows:  
-     `./configure`  
-     `make -j4` #in the rest of the wiki, replace `-j4` by `-jN` where N is the number of free cores in your computer  
-      `sudo make install`  #Consult Coq documentation to do a local install if you don't have root privileges
+* [Coq v8.5](https://coq.inria.fr/download) : 
 
 * [CoRN](http://corn.cs.ru.nl/) and [MathClasses](https://github.com/math-classes/math-classes) respectively provide the theory of real analysis and algebra used in ROSCoq. CoRN itself depends on MathClasses. They don't fully compile in Coq 8.5. However, all files needed by ROSCoq compile, although after a minor fix in my fork. ROSCoq comes with a script to download and compile the right versions of these libraries.  
 
@@ -49,5 +34,4 @@ You also need to set 3 environment variables. So that roshask can correctly comp
 `export COQ_CoRN_PHYSICAL=~/ROSCoq/dependencies/corn/`  
 `export COQ_MathClasses_PHYSICAL=~/ROSCoq/dependencies/corn/math-classes/src/`  
 You should add the above three lines to `~/.bashrc` and then execute `source ~/.bashrc`
-
 
