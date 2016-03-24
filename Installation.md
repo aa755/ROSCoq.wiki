@@ -16,7 +16,7 @@ This fork of roshask also [builds Coq types](https://github.com/aa755/ROSCoq/wik
 # Installing ROSCoq
     git clone --recursive https://github.com/aa755/ROSCoq.git
     cd ROSCoq/
-Please open installDependencies.sh and replace `-j2` accordingly. This is optional but important because the next step, which downloads and compiles CoRN and MathClasses, takes a long time (several hours on a single core). But it is extremely parallelizable. You will see some errors. This should not be a problem.  
+Please open `installDependencies.sh` and replace `-j2` accordingly. This is optional but important because the next step, which downloads and compiles CoRN and MathClasses, takes a long time (several hours on a single core). But it is extremely parallelizable. You will see some errors. This should not be a problem.  
 `bash -x installDependencies.sh`  
 Now, compile ROSCoq itself:  
 `scons -j2 -k`
